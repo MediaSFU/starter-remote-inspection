@@ -1,0 +1,14 @@
+node_modules/
+dist/
+coverage/
+.cache/
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+*.webm
+*.mp4
+.DS_Store
+
+dependency-audit*.json

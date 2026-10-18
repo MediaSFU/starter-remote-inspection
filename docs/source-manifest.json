@@ -1,0 +1,131 @@
+{
+  "schema": "mediasfu.inspection.source/v1",
+  "capturedAt": "2026-10-18T01:59:56.710Z",
+  "origin": "MediaSFU website inspection MVP; desktop staging acceptance 2026-10-18",
+  "adapters": [
+    "agentConfig.ts: standalone public nickname configuration",
+    "src/main.jsx: customer/console routing"
+  ],
+  "files": [
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/agentReplies.js",
+      "sha256": "cb95a1f35f6f235f0f6c274d2eac7c9e75efcdf9912f44897510b523bbca77ea"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/Inspection.css",
+      "sha256": "43e548111e4471e6f694ee7c60fbb75aa17bf8f4f2989ebd6d24a58370bae422"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspection.test.js",
+      "sha256": "8b1e0b39331982523f072fa6033183f5d49d54248b45e503ac083f993243f6d9"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/InspectionCustomerPage.js",
+      "sha256": "19db35b993d4a276ed7d597febae00e478b782dbd6527a5136baa8752a134621"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/InspectionCustomerPage.test.js",
+      "sha256": "96e38b89b145af559a7ffb97735bb373c521ef0813dc01cca254db70d3cfa180"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionLink.js",
+      "sha256": "e997143f2ef1fc7aba1bef690ff673c9ab8d07539f2471025ec7fa4cd90542bf"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionPreflight.js",
+      "sha256": "47ab8d1205595e963f4c92828482559f0dff24beeaf842040d1f8828a28291f4"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionPreflight.test.js",
+      "sha256": "97d0b583008dedcd21de8ccd917d01d60bee5a393718f0edad3d584e4805a621"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionReport.js",
+      "sha256": "833e5c03b35aeed4b437783f3b7f036d4fee0bf9ed72cdabeaafb53cbf1c4ac7"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionRequirements.js",
+      "sha256": "06e00c41759f428e7d3d28ed1e0ee37f6be67221ac8406c0e7035ba6b7e7457b"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionRequirements.test.js",
+      "sha256": "b21ac162ef559bae6808e2d8dbf23c0dddd82e3ff9ac906936b2fbe07954f59c"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionSummary.js",
+      "sha256": "eef3da7ae67da5f25df42a853c494d62a962a30b61c8eadbd63778c312d613d5"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/inspectionTemplates.js",
+      "sha256": "a0bc08bbecfcc4effc83be76667b4dd5ce36532309936d4eab6ea374cc9b0c48"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/InspectorConsolePage.js",
+      "sha256": "d509d15cc7c9139245f4518c01b5de7253faede02985027aaafd560e36ed1535"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/useInspectionEvidence.js",
+      "sha256": "ae72c26149ca5e670884063fd6f9417a5a42fbf8d09c5558341c188fd2222365"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/inspection/useInspectionEvidence.test.js",
+      "sha256": "bd9c387bcf49dea68e66ee2df4faee1e482d69ea4c28f7c273906e3ea6bbe4d0"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/auditLog.js",
+      "sha256": "a686d4dda217ebe34947fb6324c0f6314b57b8eaf28000c5fba6aa2c3ade7261"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/cameraControls.js",
+      "sha256": "24fd7d4e38c45f328c99779eac6933b42e87800805da260da3078d70315f8f90"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/capture.js",
+      "sha256": "66bf709ab180905ea130a6f350df89caa79e915b0855323c37ad9a770a022909"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/evidence.test.js",
+      "sha256": "e310ec233a2c3e37a12d7cac7e92a04de114459ab8bf5f199f7fd09a8e8f5271"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/geo.js",
+      "sha256": "d48730530ad9f90c8c2758db0cfabcbdb8c62fb17402ec87a28018b2e210943c"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/hash.js",
+      "sha256": "88304ce7b2116b19b05c95122b5ecd5c1de873303118ebcdbd020c1fee8cd30c"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/index.js",
+      "sha256": "b3b6fc64abbee9b31f8b25280a6e49fac94045e1464497ade942c7ed446dc697"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/recorder.js",
+      "sha256": "b3f51225bffe421b7f117b3e7a198b2b5c612d9b75822a39c476d2e81edf8c79"
+    },
+    {
+      "file": "src/components/Navigation/MainNavigation/Kits/shared/evidence/recorder.test.js",
+      "sha256": "d22c8d2020c3606da528f425eb8dd9ba992254a9b7bfa2962397ae3d8faa6125"
+    },
+    {
+      "file": "src/components/Generic/AgentShowcase/agentEngine/agentOutputRouting.ts",
+      "sha256": "bb4eb58d56b938edd46b63f7fd90311311c31be19e22b931d0e63680fcb06243"
+    },
+    {
+      "file": "src/components/Generic/AgentShowcase/agentEngine/audioPlaybackEnvelope.ts",
+      "sha256": "13da2d7a4e1816c1e6a3435da0657513db8de9100ff18c6bbe7c11ca43a022a4"
+    },
+    {
+      "file": "src/components/Generic/AgentShowcase/agentEngine/MediaSFUHandler.tsx",
+      "sha256": "311e2a5fea49e4a4d2f316041aae984e320e9159a72109a339b8cbaa2413e375"
+    },
+    {
+      "file": "src/components/Generic/AgentShowcase/agentEngine/useAgentSession.tsx",
+      "sha256": "9f75f3231cd1efb7e31bf3a9f7af7b735b5050dfe5f55f9deb1521d180d62bb9"
+    },
+    {
+      "file": "src/components/Generic/AgentShowcase/agentEngine/useAudioVideoSDK.ts",
+      "sha256": "d898af53be361f0270984ed9ea5ffe1330f13f7834535106929347dc3b05d2db"
+    }
+  ]
+}
