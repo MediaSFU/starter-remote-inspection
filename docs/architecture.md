@@ -18,13 +18,23 @@ account. Provider keys resolve inside the MediaSFU service. Audio/video are sent
 to that service and the selected AI providers after consent. Local evidence is
 not uploaded by this starter: it stays in browser memory until export/share.
 
-Required/optional policy comes from `inspectionTemplates.js`; report sealing
-includes steps, media references, transcript and summary. `Kits/shared/evidence`
+Required/optional policy comes from `src/inspection/inspectionTemplates.ts`; report
+sealing includes steps, media references, transcript and summary. `src/evidence`
 provides capture, recording, geolocation and SHA-256 audit utilities.
-`inspectionReport.js` exports/imports ZIPs, validates manifests and renders PDFs.
+`src/inspection/inspectionReport.ts` exports/imports ZIPs, validates manifests and renders PDFs.
 Local time and optional clock comparisons are informational, not trusted signing.
 
-`docs/source-manifest.json` records exact website source extraction hashes.
-`agentConfig.ts`, `main.jsx` and the standalone server/build/test setup are adapters.
-Keep the original engine behavior in sync when adopting upstream fixes. Do not
-replace SDK media lifecycle handling with a parallel camera/room implementation.
+## Where things are
+
+| Folder | What is in it |
+| --- | --- |
+| `src/inspection` | The customer page, the inspector console, checklists, links and the report |
+| `src/evidence` | Photos, recording, location, clock check, hashes and the audit trail; no framework |
+| `src/agent` | The live session with the AI guide, on `mediasfu-reactjs` |
+| `server` | Serves the built page and makes the one room request |
+
+The browser code is bundled by esbuild. Node runs the server, the scripts and their
+tests directly from TypeScript, so there is no build step for them (Node 22.18 or newer).
+
+Leave camera, microphone and room handling to the SDK; a second camera or room
+implementation beside it would compete for the same devices.

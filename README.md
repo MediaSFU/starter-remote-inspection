@@ -4,9 +4,9 @@
 
 No app to install, no inspector on the call, and no evidence uploaded to anyone's cloud until your customer chooses to share it.
 
-▶ **Try it live:** [mediasfu.com/showcases/inspection](https://mediasfu.com/showcases/inspection) · **Docs:** [MediaSFU quickstart](https://mediasfu.com/docs/usage/quickstart)
+[Live demo](https://mediasfu.com/showcases/remote-inspection) · [What it does for your team](https://mediasfu.com/solutions/inspection) · [Get a free key](https://mediasfu.com/api-keys)
 
----
+![The inspector console with a verified evidence package](docs/images/inspector-console.webp)
 
 ## Who it's for
 
@@ -18,7 +18,7 @@ No app to install, no inspector on the call, and no evidence uploaded to anyone'
 | Field service pre-visit | `field-service` | Equipment, rating plate, fault indicator, connections, access route, safety hazards |
 | Anything else | `general-visual` | Object overview, a useful detail, visible condition (or define your own) |
 
-Templates are plain JavaScript, so adding your own is a few lines (see [Customization](docs/customization.md)).
+Templates are plain typed objects, so adding your own is a few lines (see [Customization](docs/customization.md)).
 
 ## What your inspector receives
 
@@ -51,11 +51,11 @@ Two pages ship in the box:
 - **`/inspect/console`**: create links and review or verify packages (needs no credentials)
 - **`/inspect?template=general-visual&case=DEMO-01`**: the customer's guided camera session
 
-This is the same inspection engine that runs on mediasfu.com, packaged with a small standalone server. More detail in [Architecture](docs/architecture.md).
+It is built from the inspection that runs on mediasfu.com, packaged with a small standalone server. More detail in [Architecture](docs/architecture.md).
 
 ## Quick start (5 minutes, no keys needed)
 
-Requires Node.js 22+.
+Requires Node.js 22.18 or newer.
 
 ```bash
 git clone https://github.com/MediaSFU/starter-remote-inspection.git
@@ -81,6 +81,7 @@ Open **http://localhost:3004/inspect/console**. You can generate links, review r
    | --- | --- |
    | `MEDIASFU_API_USERNAME`, `MEDIASFU_API_KEY` | Your account and sandbox key. **Server only**, never sent to browsers |
    | `INSPECTION_REALTIME_NICKNAME` | Realtime voice model (must support vision) |
+   | `INSPECTION_REALTIME_MODEL` | Optional: the live voice model to use when that credential is saved with another model |
    | `INSPECTION_LLM_NICKNAME` | Text LLM (must support vision) |
    | `INSPECTION_VISION_NICKNAME` | Vision model for explicit image checks |
    | `INSPECTION_STT_NICKNAME`, `INSPECTION_TTS_NICKNAME` | Speech-to-text and text-to-speech |
@@ -95,7 +96,9 @@ Open **http://localhost:3004/inspect/console**. You can generate links, review r
 ## The customer experience
 
 - The guide speaks each step and checks the live camera view.
-- **Save photo & ask AI** captures a still and asks the guide to confirm the step. **Save photo only** keeps evidence without claiming confirmation.
+- Opened on a computer, the page offers a QR code to continue on a phone. The choice stays with the customer.
+- During the inspection the customer can pick another camera or microphone. If the new camera can't start, the current one stays on.
+- **Save photo & ask AI** captures a still and asks the guide to confirm the step. Only an answer to such a check confirms it. **Save photo only** keeps evidence without claiming confirmation.
 - A confirmed step moves on to the next. Customers can mark a view as unavailable, or skip optional ones.
 - Required evidence comes from the template. If something required is missing, the report is marked **incomplete**, and **Finish** is always available.
 - **Finish** ends the session, stops the camera and seals the report. Customers should **export the ZIP before closing the tab**, since nothing is stored server-side.
@@ -113,7 +116,7 @@ Before exposing this publicly, work through [Deployment](docs/deployment.md):
 
 ## Good to know
 
-- **Browser-only MVP.** It has no native app, live human inspector, cloud evidence archive or completion webhook yet.
+- **Runs in the browser.** It has no native app, live human inspector, cloud evidence archive or completion webhook yet.
 - **Recordings live in browser memory**, so keep sessions short. Exported WebM recordings play in Chrome. Keep the original ZIP rather than transcoding it, because some decoders report timestamp warnings.
 - **AI can be wrong.** Always have a person review findings and photos before a business decision.
 - **Costs:** the source is free (MIT). Live MediaSFU sessions and your AI provider usage are billed to your accounts.
@@ -128,6 +131,8 @@ Before exposing this publicly, work through [Deployment](docs/deployment.md):
 | [Testing](docs/testing.md) | Automated tests and a real-session checklist |
 | [Security](SECURITY.md) | Responsible disclosure and data-handling limits |
 
-`npm test` runs the UI/evidence regression suite and the broker tests. `npm run verify:source` confirms the engine matches the version shipped on mediasfu.com. CI runs a clean install, both checks, `doctor` and a production build, without live credentials.
+The whole project is TypeScript, checked with `strict`. `npm run typecheck` checks browser, server and scripts; `npm test` runs the page, evidence and broker tests, and opens a package made by the first version to prove that older cases still verify. CI also runs `doctor` and a production build, without live credentials.
 
-MIT © MediaSFU · [Platform docs](https://mediasfu.com/docs/usage/quickstart) · [Source](https://github.com/MediaSFU/starter-remote-inspection)
+[Kits and starters](https://mediasfu.com/kits) · [MediaSFU docs](https://mediasfu.com/docs/) · [Support](https://mediasfu.com/support)
+
+MIT licensed.

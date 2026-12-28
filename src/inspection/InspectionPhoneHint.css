@@ -1,0 +1,23 @@
+.inspection-phone { margin: 18px 0; padding: 14px; background: #0c1424; border: 1px solid rgba(148,163,184,.22); border-radius: 14px; color: #e8eef6; text-align: left; }
+.inspection-phone__intro { display: flex; align-items: flex-start; gap: 10px; }
+.inspection-phone__intro > svg { flex: none; color: #2dd4bf; margin-top: 2px; }
+.inspection-phone__intro strong { font-size: 14px; }
+.inspection-phone p { margin: 5px 0 0; color: #c3cfdd; font-size: 12.5px; line-height: 1.5; }
+.inspection-phone__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.inspection-phone button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 8px 10px; border: 1px solid rgba(148,163,184,.22); border-radius: 10px; background: #111b2e; color: #e8eef6; font: inherit; font-size: 12px; cursor: pointer; }
+.inspection-phone button:hover { background: #131e31; }
+.inspection-phone button:focus-visible, .inspection-phone input:focus-visible { outline: 2px solid #2dd4bf; outline-offset: 3px; }
+.inspection-phone__handoff { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 12px; margin-top: 14px; padding-top: 14px; border-top: 1px solid rgba(148,163,184,.22); }
+.inspection-phone__qr { align-self: start; justify-self: start; background: #ffffff; padding: 6px; border-radius: 10px; line-height: 0; }
+.inspection-phone__link { min-width: 0; }
+.inspection-phone label { display: block; margin: 8px 0 5px; color: #c3cfdd; font-size: 12px; }
+.inspection-phone input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 38px; border: 1px solid rgba(148,163,184,.22); border-radius: 9px; padding: 8px; background: #060a13; color: #e8eef6; font: inherit; font-size: 12px; }
+.inspection-phone__link button { margin-top: 8px; }
+.inspection-phone__local, .inspection-phone__privacy, .inspection-phone__notice { grid-column: 1 / -1; }
+.inspection-phone__origin { display: flex; align-items: center; gap: 8px; }
+.inspection-phone__origin button { flex: none; }
+.inspection-phone .inspection-phone__privacy { font-size: 11px; color: #8394aa; }
+.inspection-phone .inspection-phone__notice { color: #38bdf8; }
+.inspection-phone-tip { display: flex; align-items: flex-start; gap: 7px; margin: 14px 0; color: #c3cfdd; font-size: 12.5px; line-height: 1.5; }
+.inspection-phone-tip svg { flex: none; color: #2dd4bf; }
+@media (max-width: 480px) { .inspection-phone__handoff { grid-template-columns: minmax(0, 1fr); } .inspection-phone__origin { align-items: stretch; flex-direction: column; } }

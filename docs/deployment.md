@@ -3,7 +3,7 @@
 ## Local development
 
 `npm run dev` builds then serves on `127.0.0.1:3004`. The broker is disabled by
-default. `.env` is excluded from Git. Only the five public nickname variables are
+default. `.env` is excluded from Git. Only the public nickname and model variables are
 embedded in the JavaScript bundle; server keys are read by the Node process.
 
 The browser's origin must exactly match `APP_ORIGIN`; localhost and 127.0.0.1 are

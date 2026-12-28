@@ -4,7 +4,7 @@
 
 ```bash
 npm ci
-npm run verify:source
+npm run typecheck
 npm test
 npm run doctor
 npm run build
@@ -35,20 +35,3 @@ gates, request shape and concurrent idempotency. They do not prove a live accoun
    unrelated rooms. If cleanup is uncertain, inspect the owned room before retry.
 7. Remove test exports from your own device once review/retention is complete.
    Stopping the Node process does not itself end a room already created upstream.
-
-## Prior implementation evidence
-
-On 18 October 2026 the website implementation completed a controlled desktop run
-against staging: generated mug video/audio, real AI step checks, local recording,
-ZIP export and second-context console verification. Local tracks ended and the
-owned room was absent from controller and media runtime. Those private operational
-receipts are not shipped in this public repository.
-
-The extracted source manifest binds this implementation to that source snapshot.
-The standalone broker is additionally contract-tested in this repository. Your
-account/provider and physical-phone acceptance remain deployment-specific.
-
-One Chrome VP9/Opus recording played in Chrome and decoded to the expected duration,
-but FFmpeg emitted timestamp rounding warnings and an Opus packet warning. Universal
-error-free archive interoperability is not claimed. Samsung rear camera/torch/zoom
-are not certified by the generated desktop run.
